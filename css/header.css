@@ -19,8 +19,8 @@
   letter-spacing: 0.02em;
   color: #2e2f42;
 }
-.navigation:hover,
-.navigation:focus {
+.nav-link:hover,
+.nav-link:focus {
   color: #404bbf;
 }
 .address {
@@ -31,12 +31,8 @@
   color: #434455;
   font-style: normal;
 }
-.mailto:hover,
-.mailto:focus {
-  color: #404bbf;
-}
-.tel:hover,
-.tel:focus {
+.address-link:hover,
+.address-link:focus {
   color: #404bbf;
 }
 .address a {
