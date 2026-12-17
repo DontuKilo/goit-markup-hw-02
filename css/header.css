@@ -23,6 +23,10 @@
 .nav-link:focus {
   color: #404bbf;
 }
+.address-link {
+  color: inherit;
+}
+
 .address {
   font-weight: 400;
   font-size: 16px;
@@ -34,7 +38,4 @@
 .address-link:hover,
 .address-link:focus {
   color: #404bbf;
-}
-.address a {
-  color: inherit;
 }
