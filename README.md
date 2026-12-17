@@ -1,1 +1,1 @@
-# This is first GOIT homework
+# This is second GOIT homework
